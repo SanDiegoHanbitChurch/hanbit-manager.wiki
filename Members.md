@@ -7,5 +7,10 @@
     * Email address
     * Birthday
     * Avatar
+    * Attendance record
+      * Sunday service
+        * Date based
+      * Mokjang meeting
+        * Date based
   * Prayer request
   

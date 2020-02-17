@@ -1,4 +1,4 @@
 # Chowon management
   * Leader
   * Mokjangs
-  * Event schedule
+  * Event schedule(Picnic/Cleaning)

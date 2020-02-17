@@ -7,6 +7,7 @@
       * Pastors, Elders, Mokjas, Members
   * Add/Edit/Delete Mokjang members
     * Member's address information management
+  * Can import/export excel data 
   * Mokjang members attendance management
     * Sunday service
     * Mokjang meeting participation

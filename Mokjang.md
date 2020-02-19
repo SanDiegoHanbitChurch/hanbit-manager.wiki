@@ -1,5 +1,7 @@
-# Mokjang management
+# Mokjang
+
+  * Name
   * Leader
-  * Member families
+  * [Member Families](https://github.com/SanDiegoHanbitChurch/hanbit-manager/wiki/Member-Family)
   * Which Chowon it belongs to
   * Event schedule(Food preparation/Dishwashing)

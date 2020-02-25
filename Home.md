@@ -1,6 +1,5 @@
 # Customer feedback of the hanbit manager homepage features. 
 
-
 ## 1.0
 * Login/Logout
 * Display web portal page upon successful login
@@ -14,6 +13,7 @@
   * 방문자 카드 입력
   * 등록 -> 목장 등록
 * 훈련여부 표시
+* [다지인 피드백](https://github.com/SanDiegoHanbitChurch/hanbit-manager/wiki/Design-Feedback)
 
 ## 1.1
 * Mokjang members attendance management
@@ -22,7 +22,6 @@
   * Reminders
 * Search
   * 교인검색 - need to define search criteria
-
 
 ## 1.2
 * Prayer request of mokjang members
